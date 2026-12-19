@@ -1,0 +1,211 @@
+name,canonical_name,category
+python,Python,Programming
+java,Java,Programming
+c++,C++,Programming
+c,C,Programming
+c#,C#,Programming
+javascript,JavaScript,Programming
+typescript,TypeScript,Programming
+go,Go,Programming
+rust,Rust,Programming
+r,R,Programming
+scala,Scala,Programming
+kotlin,Kotlin,Programming
+swift,Swift,Programming
+php,PHP,Programming
+ruby,Ruby,Programming
+bash,Bash,Programming
+shell scripting,Shell Scripting,Programming
+powershell,PowerShell,Programming
+perl,Perl,Programming
+dart,Dart,Programming
+data structures,Data Structures,Programming
+algorithms,Algorithms,Programming
+oop,OOP,Programming
+artificial intelligence,Artificial Intelligence,AI
+generative ai,Generative AI,AI
+reinforcement learning,Reinforcement Learning,AI
+expert systems,Expert Systems,AI
+search algorithms,Search Algorithms,AI
+agentic ai,Agentic AI,AI
+computer agents,Computer Agents,AI
+ai ethics,AI Ethics,AI
+prompt engineering,Prompt Engineering,AI
+rag,RAG,AI
+machine learning,Machine Learning,ML
+scikit-learn,Scikit-Learn,ML
+xgboost,XGBoost,ML
+lightgbm,LightGBM,ML
+catboost,CatBoost,ML
+random forest,Random Forest,ML
+svm,SVM,ML
+support vector machine,Support Vector Machine,ML
+decision trees,Decision Trees,ML
+gradient boosting,Gradient Boosting,ML
+linear regression,Linear Regression,ML
+logistic regression,Logistic Regression,ML
+k-means,K-Means,ML
+clustering,Clustering,ML
+classification,Classification,ML
+regression,Regression,ML
+supervised learning,Supervised Learning,ML
+unsupervised learning,Unsupervised Learning,ML
+feature engineering,Feature Engineering,ML
+hyperparameter tuning,Hyperparameter Tuning,ML
+model evaluation,Model Evaluation,ML
+cross-validation,Cross-Validation,ML
+ensemble learning,Ensemble Learning,ML
+deep learning,Deep Learning,Deep Learning
+tensorflow,TensorFlow,Deep Learning
+pytorch,PyTorch,Deep Learning
+keras,Keras,Deep Learning
+neural networks,Neural Networks,Deep Learning
+artificial neural networks,Artificial Neural Networks,Deep Learning
+ann,ANN,Deep Learning
+rnn,RNN,Deep Learning
+lstm,LSTM,Deep Learning
+gru,GRU,Deep Learning
+gan,GAN,Deep Learning
+autoencoders,Autoencoders,Deep Learning
+transfer learning,Transfer Learning,Deep Learning
+backpropagation,Backpropagation,Deep Learning
+cuda,CUDA,Deep Learning
+nlp,NLP,NLP
+natural language processing,Natural Language Processing,NLP
+nltk,NLTK,NLP
+spacy,spaCy,NLP
+transformers,Transformers,NLP
+bert,BERT,NLP
+roberta,RoBERTa,NLP
+t5,T5,NLP
+hugging face,Hugging Face,NLP
+word2vec,Word2Vec,NLP
+glove,GloVe,NLP
+fasttext,FastText,NLP
+tf-idf,TF-IDF,NLP
+cosine similarity,Cosine Similarity,NLP
+tokenization,Tokenization,NLP
+lemmatization,Lemmatization,NLP
+stemming,Stemming,NLP
+named entity recognition,Named Entity Recognition,NLP
+ner,NER,NLP
+sentiment analysis,Sentiment Analysis,NLP
+text classification,Text Classification,NLP
+topic modeling,Topic Modeling,NLP
+llm,LLM,NLP
+large language models,Large Language Models,NLP
+langchain,LangChain,NLP
+gpt,GPT,NLP
+llama,LLaMA,NLP
+vector databases,Vector Databases,NLP
+chromadb,ChromaDB,NLP
+pinecone,Pinecone,NLP
+faiss,FAISS,NLP
+computer vision,Computer Vision,Computer Vision
+opencv,OpenCV,Computer Vision
+cnn,CNN,Computer Vision
+convolutional neural networks,Convolutional Neural Networks,Computer Vision
+yolo,YOLO,Computer Vision
+yolov8,YOLOv8,Computer Vision
+image processing,Image Processing,Computer Vision
+object detection,Object Detection,Computer Vision
+image segmentation,Image Segmentation,Computer Vision
+resnet,ResNet,Computer Vision
+vgg,VGG,Computer Vision
+pil,PIL,Computer Vision
+pillow,Pillow,Computer Vision
+mediapipe,MediaPipe,Computer Vision
+tesseract,Tesseract,Computer Vision
+ocr,OCR,Computer Vision
+optical character recognition,Optical Character Recognition,Computer Vision
+face recognition,Face Recognition,Computer Vision
+pose estimation,Pose Estimation,Computer Vision
+pandas,Pandas,Data Science
+numpy,NumPy,Data Science
+scipy,SciPy,Data Science
+power bi,Power BI,Data Science
+tableau,Tableau,Data Science
+matplotlib,Matplotlib,Data Science
+seaborn,Seaborn,Data Science
+plotly,Plotly,Data Science
+data analysis,Data Analysis,Data Science
+data visualization,Data Visualization,Data Science
+exploratory data analysis,Exploratory Data Analysis,Data Science
+eda,EDA,Data Science
+statistics,Statistics,Data Science
+probability,Probability,Data Science
+data mining,Data Mining,Data Science
+data cleaning,Data Cleaning,Data Science
+big data,Big Data,Data Science
+pyspark,PySpark,Data Science
+apache spark,Apache Spark,Data Science
+excel,Excel,Data Science
+statsmodels,Statsmodels,Data Science
+time series,Time Series,Data Science
+a/b testing,A/B Testing,Data Science
+jupyter,Jupyter,Data Science
+sql,SQL,Databases
+postgresql,PostgreSQL,Databases
+sqlite,SQLite,Databases
+mysql,MySQL,Databases
+mongodb,MongoDB,Databases
+redis,Redis,Databases
+elasticsearch,Elasticsearch,Databases
+firebase,Firebase,Databases
+neo4j,Neo4j,Databases
+cassandra,Cassandra,Databases
+dynamodb,DynamoDB,Databases
+oracle,Oracle,Databases
+sql server,SQL Server,Databases
+sqlalchemy,SQLAlchemy,Databases
+orm,ORM,Databases
+aws,AWS,Cloud
+amazon web services,Amazon Web Services,Cloud
+gcp,GCP,Cloud
+google cloud,Google Cloud,Cloud
+azure,Azure,Cloud
+microsoft azure,Microsoft Azure,Cloud
+cloud architecture,Cloud Architecture,Cloud
+serverless,Serverless,Cloud
+lambda,AWS Lambda,Cloud
+s3,AWS S3,Cloud
+ec2,AWS EC2,Cloud
+sagemaker,SageMaker,Cloud
+bigquery,BigQuery,Cloud
+vertex ai,Vertex AI,Cloud
+docker,Docker,DevOps
+kubernetes,Kubernetes,DevOps
+git,Git,DevOps
+github,GitHub,DevOps
+gitlab,GitLab,DevOps
+ci/cd,CI/CD,DevOps
+github actions,GitHub Actions,DevOps
+jenkins,Jenkins,DevOps
+terraform,Terraform,DevOps
+linux,Linux,DevOps
+unix,Unix,DevOps
+mlops,MLOps,DevOps
+mlflow,MLflow,DevOps
+dvc,DVC,DevOps
+prometheus,Prometheus,DevOps
+pytest,Pytest,DevOps
+html,HTML,Web Development
+html5,HTML5,Web Development
+css,CSS,Web Development
+css3,CSS3,Web Development
+react,React,Web Development
+react.js,React,Web Development
+vue.js,Vue.js,Web Development
+angular,Angular,Web Development
+fastapi,FastAPI,Web Development
+flask,Flask,Web Development
+django,Django,Web Development
+node.js,Node.js,Web Development
+express,Express,Web Development
+rest api,REST API,Web Development
+graphql,GraphQL,Web Development
+tailwind css,Tailwind CSS,Web Development
+bootstrap,Bootstrap,Web Development
+json,JSON,Web Development
+websockets,WebSockets,Web Development
+streamlit,Streamlit,Web Development

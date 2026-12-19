@@ -1,0 +1,30 @@
+# Pinned dependencies verified on Python 3.13.5 (Windows x64)
+# Note: spaCy and NLTK are intentionally omitted from required pins because
+# spaCy's C-extension dependencies frequently fail to build on Python 3.13;
+# our NLP module uses zero-binary pure Python regex + section-aware parsing
+# plus scikit-learn TF-IDF vectorization so installs succeed reliably everywhere.
+# Optional NLP/OCR extras (uncomment only if needed on your OS):
+#   spacy==3.8.15
+#   nltk==3.10.3
+#   python-dotenv==1.1.1
+
+fastapi==0.141.1
+uvicorn==0.52.3
+pydantic==2.13.4
+email-validator==2.3.0
+SQLAlchemy==2.0.52
+python-multipart==0.0.32
+Jinja2==3.1.6
+PyJWT==2.13.0
+bcrypt==5.0.0
+pymupdf==1.28.2
+python-docx==1.2.0
+pytesseract==0.3.13
+pillow==12.3.0
+scikit-learn==1.9.0
+scipy==1.18.0
+pandas==3.0.5
+numpy==2.5.2
+joblib==1.5.3
+pytest==9.1.1
+httpx==0.28.1

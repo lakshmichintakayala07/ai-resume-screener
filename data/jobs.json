@@ -1,0 +1,887 @@
+[
+  {
+    "id": 1,
+    "title": "AI Engineer",
+    "company": "Apex AI Systems [Sample Demo]",
+    "location": "Bangalore, India",
+    "employment_type": "Full-time",
+    "experience_years": 2.0,
+    "education": "B.Tech / M.Tech in Computer Science, AI, or Data Science",
+    "description": "Sample/demo role: Design, evaluate, and deploy scalable artificial intelligence applications, fine-tune neural networks, and integrate LLM pipelines with backend services.",
+    "responsibilities": "Build and evaluate AI models; deploy REST inference APIs with FastAPI and Docker; collaborate with engineering teams on monitoring.",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "PyTorch",
+      "TensorFlow",
+      "FastAPI",
+      "Docker"
+    ],
+    "preferred_skills": [
+      "Transformers",
+      "LangChain",
+      "Kubernetes",
+      "AWS",
+      "MLOps"
+    ],
+    "salary": "INR 12-18 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/1"
+  },
+  {
+    "id": 2,
+    "title": "Machine Learning Engineer",
+    "company": "NeuralMetrics Labs [Sample Demo]",
+    "location": "Hyderabad, India",
+    "employment_type": "Full-time",
+    "experience_years": 2.0,
+    "education": "B.Tech in Computer Science, AI, or related field",
+    "description": "Sample/demo role: Optimize machine learning algorithms, train predictive models on tabular and time-series data, and deploy models to cloud production environments.",
+    "responsibilities": "Perform feature engineering; train and tune supervised ML models; automate evaluation pipelines and experiment tracking.",
+    "required_skills": [
+      "Python",
+      "Scikit-Learn",
+      "Machine Learning",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "Docker"
+    ],
+    "preferred_skills": [
+      "XGBoost",
+      "MLflow",
+      "AWS",
+      "Feature Engineering",
+      "Git"
+    ],
+    "salary": "INR 10-16 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/2"
+  },
+  {
+    "id": 3,
+    "title": "Data Scientist",
+    "company": "DataPulse Analytics [Sample Demo]",
+    "location": "Mumbai, India",
+    "employment_type": "Full-time",
+    "experience_years": 1.5,
+    "education": "B.Sc / B.Tech / M.Sc in Statistics, Data Science, or Mathematics",
+    "description": "Sample/demo role: Perform exploratory data analysis, build statistical regression and classification models, design A/B experiments, and create executive dashboards.",
+    "responsibilities": "Explore and clean datasets; build statistical predictive models; present insights to stakeholders through dashboards.",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "Statistics",
+      "Data Analysis",
+      "Matplotlib",
+      "Seaborn"
+    ],
+    "preferred_skills": [
+      "Power BI",
+      "Tableau",
+      "Scikit-Learn",
+      "PySpark",
+      "R"
+    ],
+    "salary": "INR 9-14 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/3"
+  },
+  {
+    "id": 4,
+    "title": "Data Analyst",
+    "company": "InsightTech Solutions [Sample Demo]",
+    "location": "Remote",
+    "employment_type": "Full-time",
+    "experience_years": 1.0,
+    "education": "Bachelor's Degree in CS, Data Analytics, or Business Intelligence",
+    "description": "Sample/demo role: Analyze large datasets, write complex SQL queries, generate recurring business intelligence dashboards, and deliver actionable insights.",
+    "responsibilities": "Write optimized SQL queries; design Power BI and Tableau dashboards; automate weekly KPI reports.",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Tableau",
+      "Data Analysis",
+      "Python",
+      "Pandas"
+    ],
+    "preferred_skills": [
+      "Statistics",
+      "PostgreSQL",
+      "Data Visualization",
+      "Git"
+    ],
+    "salary": "INR 6-10 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/4"
+  },
+  {
+    "id": 5,
+    "title": "NLP Engineer",
+    "company": "LingoAI Technologies [Sample Demo]",
+    "location": "Bangalore, India",
+    "employment_type": "Full-time",
+    "experience_years": 2.0,
+    "education": "B.Tech / M.Tech with NLP or AI specialization",
+    "description": "Sample/demo role: Develop state-of-the-art NLP systems, tokenization models, NER extractors, sentiment classifiers, and transformer fine-tuning pipelines.",
+    "responsibilities": "Preprocess text corpora; train and fine-tune BERT/transformer models; deploy NLP APIs for classification and NER.",
+    "required_skills": [
+      "Python",
+      "NLP",
+      "spaCy",
+      "NLTK",
+      "Transformers",
+      "BERT",
+      "PyTorch",
+      "Hugging Face"
+    ],
+    "preferred_skills": [
+      "LangChain",
+      "Vector Databases",
+      "FastAPI",
+      "Docker"
+    ],
+    "salary": "INR 12-18 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/5"
+  },
+  {
+    "id": 6,
+    "title": "Computer Vision Engineer",
+    "company": "Visionary Robotics [Sample Demo]",
+    "location": "Pune, India",
+    "employment_type": "Full-time",
+    "experience_years": 2.0,
+    "education": "B.Tech / M.Tech in CS, AI, or Robotics",
+    "description": "Sample/demo role: Build real-time computer vision systems, object detection networks, and image segmentation pipelines using OpenCV and CNN architectures.",
+    "responsibilities": "Curate image datasets; train YOLO/CNN detection models; optimize inference speed with OpenCV.",
+    "required_skills": [
+      "Python",
+      "C++",
+      "Computer Vision",
+      "OpenCV",
+      "CNN",
+      "YOLO",
+      "PyTorch"
+    ],
+    "preferred_skills": [
+      "Object Detection",
+      "Image Processing",
+      "Docker",
+      "CUDA"
+    ],
+    "salary": "INR 11-17 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/6"
+  },
+  {
+    "id": 7,
+    "title": "Python Developer",
+    "company": "PyCloud Systems [Sample Demo]",
+    "location": "Chennai, India",
+    "employment_type": "Full-time",
+    "experience_years": 2.0,
+    "education": "B.Tech in CS or Software Engineering",
+    "description": "Sample/demo role: Design modular backend microservices, REST APIs, database integration scripts, and automated test pipelines using Python.",
+    "responsibilities": "Develop and test FastAPI/Flask APIs; design relational schemas; containerize services with Docker.",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "Flask",
+      "SQL",
+      "PostgreSQL",
+      "Docker",
+      "Git",
+      "REST API"
+    ],
+    "preferred_skills": [
+      "Redis",
+      "SQLAlchemy",
+      "Linux",
+      "CI/CD"
+    ],
+    "salary": "INR 8-13 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/7"
+  },
+  {
+    "id": 8,
+    "title": "Full Stack Developer",
+    "company": "OmniStack Cloud [Sample Demo]",
+    "location": "Bangalore, India",
+    "employment_type": "Full-time",
+    "experience_years": 2.0,
+    "education": "B.Tech in CS, IT, or equivalent",
+    "description": "Sample/demo role: Develop full-stack web applications using React on the frontend and FastAPI/Python on the backend with PostgreSQL storage.",
+    "responsibilities": "Build responsive React interfaces; implement backend REST APIs; write integration tests and manage CI/CD.",
+    "required_skills": [
+      "JavaScript",
+      "React",
+      "HTML",
+      "CSS",
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Git"
+    ],
+    "preferred_skills": [
+      "TypeScript",
+      "Tailwind CSS",
+      "Docker",
+      "AWS"
+    ],
+    "salary": "INR 9-15 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/8"
+  },
+  {
+    "id": 9,
+    "title": "Backend Developer",
+    "company": "ServerScale Systems [Sample Demo]",
+    "location": "Noida, India",
+    "employment_type": "Full-time",
+    "experience_years": 2.0,
+    "education": "B.Tech in Computer Science",
+    "description": "Sample/demo role: Build robust scalable backend microservices, manage database schemas, construct authentication pipelines, and tune API performance.",
+    "responsibilities": "Architect REST APIs; secure auth flows; optimize SQL queries and caching layers.",
+    "required_skills": [
+      "Python",
+      "Java",
+      "REST API",
+      "PostgreSQL",
+      "Docker",
+      "Redis",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Kubernetes",
+      "AWS",
+      "CI/CD",
+      "Linux"
+    ],
+    "salary": "INR 9-14 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/9"
+  },
+  {
+    "id": 10,
+    "title": "Software Developer",
+    "company": "NextGen Software [Sample Demo]",
+    "location": "Hyderabad, India",
+    "employment_type": "Full-time",
+    "experience_years": 1.5,
+    "education": "B.Tech in CS / IT",
+    "description": "Sample/demo role: Write clean, modular code, implement core feature logic, unit tests, and collaborate with cross-functional software teams.",
+    "responsibilities": "Implement product features; write clean unit tests; participate in code reviews and sprint planning.",
+    "required_skills": [
+      "Python",
+      "Java",
+      "C++",
+      "Data Structures",
+      "SQL",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "HTML",
+      "CSS",
+      "REST API"
+    ],
+    "salary": "INR 7-12 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/10"
+  },
+  {
+    "id": 11,
+    "title": "AI Intern",
+    "company": "FutureAI Research Labs [Sample Demo]",
+    "location": "Bangalore, India",
+    "employment_type": "Internship",
+    "experience_years": 0.0,
+    "education": "Enrolled in or fresher B.Tech / M.Tech AI or CS",
+    "description": "Sample/demo role: Ideal for AI students and freshers to assist researchers in prototyping machine learning, NLP, and deep learning applications.",
+    "responsibilities": "Clean and analyze datasets; train baseline ML models; document experiments and build demo APIs.",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "NumPy",
+      "Pandas",
+      "Scikit-Learn"
+    ],
+    "preferred_skills": [
+      "PyTorch",
+      "TensorFlow",
+      "FastAPI",
+      "Git",
+      "NLP"
+    ],
+    "salary": "INR 25-40k/mo (Sample)",
+    "application_url": "https://example.com/demo-jobs/11"
+  },
+  {
+    "id": 12,
+    "title": "ML Intern",
+    "company": "SmartPredict Technologies [Sample Demo]",
+    "location": "Remote",
+    "employment_type": "Internship",
+    "experience_years": 0.0,
+    "education": "B.Tech CS / AI student or fresher",
+    "description": "Sample/demo role: Work with data scientists to clean datasets, train baseline classification models, and analyze evaluation metrics.",
+    "responsibilities": "Perform EDA on structured datasets; evaluate classifiers with cross-validation; visualize model results.",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Pandas",
+      "Scikit-Learn",
+      "Matplotlib"
+    ],
+    "preferred_skills": [
+      "SQL",
+      "Jupyter",
+      "Feature Engineering",
+      "NumPy"
+    ],
+    "salary": "INR 20-35k/mo (Sample)",
+    "application_url": "https://example.com/demo-jobs/12"
+  },
+  {
+    "id": 13,
+    "title": "Data Science Intern",
+    "company": "DataHub Dynamics [Sample Demo]",
+    "location": "Mumbai, India",
+    "employment_type": "Internship",
+    "experience_years": 0.0,
+    "education": "B.Tech / B.Sc Data Science or CS",
+    "description": "Sample/demo role: Assist in exploratory data analysis, data cleaning, automated reporting scripts, and visualization dashboards.",
+    "responsibilities": "Clean raw CSV/SQL data; generate visual summaries; support analysts with statistical calculations.",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "Excel"
+    ],
+    "preferred_skills": [
+      "Power BI",
+      "Statistics",
+      "Seaborn",
+      "Matplotlib"
+    ],
+    "salary": "INR 20-35k/mo (Sample)",
+    "application_url": "https://example.com/demo-jobs/13"
+  },
+  {
+    "id": 14,
+    "title": "NLP Intern",
+    "company": "SemanticText AI [Sample Demo]",
+    "location": "Remote",
+    "employment_type": "Internship",
+    "experience_years": 0.0,
+    "education": "B.Tech CS / AI student or fresher",
+    "description": "Sample/demo role: Assist in building text tokenizers, entity recognition pipelines, sentiment analysis benchmarks, and text preprocessing utilities.",
+    "responsibilities": "Write text cleaning pipelines; benchmark NLP extractors; assist with dataset annotation and evaluation.",
+    "required_skills": [
+      "Python",
+      "NLP",
+      "NLTK",
+      "spaCy",
+      "TF-IDF"
+    ],
+    "preferred_skills": [
+      "Transformers",
+      "Hugging Face",
+      "Scikit-Learn",
+      "Cosine Similarity"
+    ],
+    "salary": "INR 25-38k/mo (Sample)",
+    "application_url": "https://example.com/demo-jobs/14"
+  },
+  {
+    "id": 15,
+    "title": "Computer Vision Intern",
+    "company": "PixVision AI [Sample Demo]",
+    "location": "Bangalore, India",
+    "employment_type": "Internship",
+    "experience_years": 0.0,
+    "education": "B.Tech CS / AI student or fresher",
+    "description": "Sample/demo role: Participate in image dataset labeling, training baseline CNN models, and testing object detection scripts using OpenCV.",
+    "responsibilities": "Preprocess image datasets; run OpenCV augmentation scripts; test trained CNN/YOLO models.",
+    "required_skills": [
+      "Python",
+      "Computer Vision",
+      "OpenCV",
+      "CNN"
+    ],
+    "preferred_skills": [
+      "PyTorch",
+      "YOLO",
+      "Image Processing",
+      "NumPy"
+    ],
+    "salary": "INR 22-35k/mo (Sample)",
+    "application_url": "https://example.com/demo-jobs/15"
+  },
+  {
+    "id": 16,
+    "title": "Junior AI Engineer",
+    "company": "Horizon AI Studio [Sample Demo]",
+    "location": "Bangalore, India",
+    "employment_type": "Full-time",
+    "experience_years": 0.0,
+    "education": "B.Tech in AI, Machine Learning, or CS (Fresher welcome)",
+    "description": "Sample/demo role: Entry-level AI Engineer role building end-to-end ML and NLP web applications for product teams.",
+    "responsibilities": "Implement NLP parsing and ML recommendation pipelines; expose models via FastAPI; write pytest test suites.",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "NLP",
+      "Scikit-Learn",
+      "FastAPI",
+      "SQL",
+      "Git"
+    ],
+    "preferred_skills": [
+      "PyTorch",
+      "TensorFlow",
+      "Docker",
+      "React",
+      "TF-IDF"
+    ],
+    "salary": "INR 6-9 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/16"
+  },
+  {
+    "id": 17,
+    "title": "Junior Machine Learning Engineer",
+    "company": "PredictaTech [Sample Demo]",
+    "location": "Pune, India",
+    "employment_type": "Full-time",
+    "experience_years": 0.5,
+    "education": "B.Tech in CS / AI / Data Science",
+    "description": "Sample/demo role: Work alongside senior ML engineers to build predictive models, monitor metrics, and package pipelines.",
+    "responsibilities": "Prepare training datasets; benchmark ML models; assist in model packaging and documentation.",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Scikit-Learn",
+      "Pandas",
+      "NumPy",
+      "SQL",
+      "Git"
+    ],
+    "preferred_skills": [
+      "XGBoost",
+      "Deep Learning",
+      "Docker",
+      "Streamlit",
+      "Matplotlib"
+    ],
+    "salary": "INR 6-10 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/17"
+  },
+  {
+    "id": 18,
+    "title": "Deep Learning Specialist",
+    "company": "DeepMatrix Research [Sample Demo]",
+    "location": "Bangalore, India",
+    "employment_type": "Full-time",
+    "experience_years": 3.0,
+    "education": "B.Tech / M.Tech in CS / AI",
+    "description": "Sample/demo role: Design deep neural networks, custom transformer layers, multi-modal embeddings, and distributed GPU training runs.",
+    "responsibilities": "Lead architecture experiments; scale training across GPUs; mentor junior engineers on deep learning.",
+    "required_skills": [
+      "Python",
+      "Deep Learning",
+      "PyTorch",
+      "TensorFlow",
+      "Keras",
+      "CNN",
+      "Transformers"
+    ],
+    "preferred_skills": [
+      "CUDA",
+      "MLOps",
+      "Docker",
+      "Kubernetes"
+    ],
+    "salary": "INR 18-26 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/18"
+  },
+  {
+    "id": 19,
+    "title": "Generative AI Developer",
+    "company": "GenAI Studio [Sample Demo]",
+    "location": "Hyderabad, India",
+    "employment_type": "Full-time",
+    "experience_years": 2.0,
+    "education": "B.Tech CS / AI",
+    "description": "Sample/demo role: Build RAG systems, prompt engineering frameworks, fine-tune open-weight LLMs, and deploy LLM applications.",
+    "responsibilities": "Design retrieval pipelines; evaluate LLM responses; optimize prompt templates and API latency.",
+    "required_skills": [
+      "Python",
+      "LLM",
+      "LangChain",
+      "Transformers",
+      "FastAPI",
+      "Vector Databases",
+      "PyTorch"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "Hugging Face",
+      "ChromaDB",
+      "AWS",
+      "RAG"
+    ],
+    "salary": "INR 14-22 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/19"
+  },
+  {
+    "id": 20,
+    "title": "MLOps Engineer",
+    "company": "PipelineOps [Sample Demo]",
+    "location": "Bangalore, India",
+    "employment_type": "Full-time",
+    "experience_years": 2.5,
+    "education": "B.Tech CS or Systems Engineering",
+    "description": "Sample/demo role: Build continuous integration and automated deployment pipelines for ML models, monitoring model drift and latency.",
+    "responsibilities": "Automate ML training/deploy pipelines; manage Kubernetes clusters; monitor model performance metrics.",
+    "required_skills": [
+      "Python",
+      "Docker",
+      "Kubernetes",
+      "MLOps",
+      "MLflow",
+      "AWS",
+      "CI/CD",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Terraform",
+      "Prometheus",
+      "FastAPI",
+      "Linux"
+    ],
+    "salary": "INR 14-20 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/20"
+  },
+  {
+    "id": 21,
+    "title": "Data Engineer",
+    "company": "BigFlow Analytics [Sample Demo]",
+    "location": "Chennai, India",
+    "employment_type": "Full-time",
+    "experience_years": 2.0,
+    "education": "B.Tech CS / IT",
+    "description": "Sample/demo role: Construct ETL pipelines, manage data warehouse schemas, optimize SQL queries, and process streaming data.",
+    "responsibilities": "Build reliable ETL jobs; validate data quality; tune relational and analytical database queries.",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "PostgreSQL",
+      "Docker",
+      "Data Analysis",
+      "Linux"
+    ],
+    "preferred_skills": [
+      "PySpark",
+      "Apache Spark",
+      "AWS",
+      "CI/CD"
+    ],
+    "salary": "INR 10-16 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/21"
+  },
+  {
+    "id": 22,
+    "title": "React Frontend Engineer",
+    "company": "PixelCraft UI [Sample Demo]",
+    "location": "Remote",
+    "employment_type": "Full-time",
+    "experience_years": 2.0,
+    "education": "B.Tech / BCA / B.Sc CS",
+    "description": "Sample/demo role: Develop responsive web application dashboards using React, modern CSS, JavaScript, and state management.",
+    "responsibilities": "Implement accessible UI components; integrate REST APIs; optimize page rendering performance.",
+    "required_skills": [
+      "JavaScript",
+      "React",
+      "HTML",
+      "CSS",
+      "Tailwind CSS",
+      "Git",
+      "REST API"
+    ],
+    "preferred_skills": [
+      "TypeScript",
+      "Node.js",
+      "Bootstrap"
+    ],
+    "salary": "INR 8-13 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/22"
+  },
+  {
+    "id": 23,
+    "title": "FastAPI Backend Specialist",
+    "company": "MicroService Labs [Sample Demo]",
+    "location": "Bangalore, India",
+    "employment_type": "Full-time",
+    "experience_years": 1.5,
+    "education": "B.Tech CS / IT",
+    "description": "Sample/demo role: Build high-throughput async FastAPI REST services, optimize database pools, and implement JWT authentication.",
+    "responsibilities": "Design Pydantic schemas; build secure REST endpoints; maintain automated API test suites.",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "SQLAlchemy",
+      "SQLite",
+      "PostgreSQL",
+      "REST API"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "Redis",
+      "Pytest",
+      "Git"
+    ],
+    "salary": "INR 8-14 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/23"
+  },
+  {
+    "id": 24,
+    "title": "Data Visualization Developer",
+    "company": "VisuData Insights [Sample Demo]",
+    "location": "Mumbai, India",
+    "employment_type": "Full-time",
+    "experience_years": 1.0,
+    "education": "Bachelor's in CS / Data Science",
+    "description": "Sample/demo role: Create executive data reports, interactive BI charts, and real-time operational analytics dashboards.",
+    "responsibilities": "Translate business KPIs into dashboards; connect BI tools to SQL views; ensure visual clarity.",
+    "required_skills": [
+      "Power BI",
+      "Tableau",
+      "SQL",
+      "Python",
+      "Pandas",
+      "Matplotlib",
+      "Seaborn"
+    ],
+    "preferred_skills": [
+      "Plotly",
+      "Excel",
+      "Data Analysis"
+    ],
+    "salary": "INR 7-11 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/24"
+  },
+  {
+    "id": 25,
+    "title": "AI Product Developer",
+    "company": "InnovateAI [Sample Demo]",
+    "location": "Bangalore, India",
+    "employment_type": "Full-time",
+    "experience_years": 2.0,
+    "education": "B.Tech CS / AI",
+    "description": "Sample/demo role: Integrate AI models directly into end-user products, crafting clean REST interfaces, backend logic, and frontend views.",
+    "responsibilities": "Ship AI-powered product features; collaborate with designers; iterate on user feedback.",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "React",
+      "Machine Learning",
+      "JavaScript",
+      "SQL",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "NLP",
+      "AWS",
+      "HTML",
+      "CSS"
+    ],
+    "salary": "INR 11-17 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/25"
+  },
+  {
+    "id": 26,
+    "title": "Cloud AI Solutions Architect",
+    "company": "SkyCloud Tech [Sample Demo]",
+    "location": "Hyderabad, India",
+    "employment_type": "Full-time",
+    "experience_years": 3.0,
+    "education": "B.Tech / M.Tech CS",
+    "description": "Sample/demo role: Architect enterprise cloud infrastructures for AI/ML deployments, containerizing apps and configuring security policies.",
+    "responsibilities": "Design scalable cloud topologies; review IAM and security; guide teams on cost-efficient ML hosting.",
+    "required_skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Python",
+      "Linux",
+      "Git",
+      "CI/CD"
+    ],
+    "preferred_skills": [
+      "GCP",
+      "Azure",
+      "Terraform",
+      "MLOps"
+    ],
+    "salary": "INR 18-28 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/26"
+  },
+  {
+    "id": 27,
+    "title": "Business Intelligence Developer",
+    "company": "Enterprise IQ [Sample Demo]",
+    "location": "Noida, India",
+    "employment_type": "Full-time",
+    "experience_years": 1.5,
+    "education": "Bachelor's in CS / IT / Business",
+    "description": "Sample/demo role: Design data models, write analytical SQL statements, and maintain enterprise Power BI and Tableau dashboards.",
+    "responsibilities": "Maintain semantic BI models; automate data refreshes; support management reporting.",
+    "required_skills": [
+      "Power BI",
+      "Tableau",
+      "SQL",
+      "Data Analysis",
+      "Excel"
+    ],
+    "preferred_skills": [
+      "Python",
+      "PostgreSQL",
+      "Statistics"
+    ],
+    "salary": "INR 7-12 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/27"
+  },
+  {
+    "id": 28,
+    "title": "Full Stack AI Developer",
+    "company": "CognitiveApps [Sample Demo]",
+    "location": "Remote",
+    "employment_type": "Full-time",
+    "experience_years": 1.0,
+    "education": "B.Tech CS / AI",
+    "description": "Sample/demo role: Build end-to-end web applications embedding machine learning and NLP algorithms with modern dashboards.",
+    "responsibilities": "Connect ML models to web APIs; build clean responsive frontends; maintain database models.",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "Machine Learning",
+      "Scikit-Learn",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "SQL"
+    ],
+    "preferred_skills": [
+      "React",
+      "Docker",
+      "Tailwind CSS",
+      "NLP"
+    ],
+    "salary": "INR 8-14 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/28"
+  },
+  {
+    "id": 29,
+    "title": "Software Engineering Intern",
+    "company": "CodeLab Systems [Sample Demo]",
+    "location": "Bangalore, India",
+    "employment_type": "Internship",
+    "experience_years": 0.0,
+    "education": "B.Tech CS / IT in 3rd/4th year or fresher",
+    "description": "Sample/demo role: Ideal internship for computer science students to write modular Python/Java code, unit tests, and follow Git workflows.",
+    "responsibilities": "Fix bugs and ship small features; write unit tests; participate in daily standups.",
+    "required_skills": [
+      "Python",
+      "Java",
+      "Data Structures",
+      "Git"
+    ],
+    "preferred_skills": [
+      "SQL",
+      "HTML",
+      "CSS",
+      "REST API"
+    ],
+    "salary": "INR 18-30k/mo (Sample)",
+    "application_url": "https://example.com/demo-jobs/29"
+  },
+  {
+    "id": 30,
+    "title": "Robotics Vision Developer",
+    "company": "Autonomous Vision [Sample Demo]",
+    "location": "Pune, India",
+    "employment_type": "Full-time",
+    "experience_years": 2.0,
+    "education": "B.Tech / M.Tech CS / Robotics",
+    "description": "Sample/demo role: Develop computer vision object tracking and depth estimation algorithms for autonomous robotics.",
+    "responsibilities": "Calibrate camera pipelines; benchmark tracking accuracy; integrate vision modules with C++/Python.",
+    "required_skills": [
+      "Python",
+      "C++",
+      "Computer Vision",
+      "OpenCV",
+      "PyTorch",
+      "CNN"
+    ],
+    "preferred_skills": [
+      "YOLO",
+      "Linux",
+      "Docker"
+    ],
+    "salary": "INR 12-18 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/30"
+  },
+  {
+    "id": 31,
+    "title": "Quantitative Data Scientist",
+    "company": "AlphaQuant [Sample Demo]",
+    "location": "Mumbai, India",
+    "employment_type": "Full-time",
+    "experience_years": 2.0,
+    "education": "B.Tech / M.Sc in Math, Stats, or CS",
+    "description": "Sample/demo role: Build quantitative predictive models, backtest time-series strategies, and optimize statistical pipelines.",
+    "responsibilities": "Analyze high-frequency datasets; validate statistical assumptions; evaluate backtest stability.",
+    "required_skills": [
+      "Python",
+      "NumPy",
+      "Pandas",
+      "Statistics",
+      "Scikit-Learn",
+      "SciPy"
+    ],
+    "preferred_skills": [
+      "SQL",
+      "Matplotlib",
+      "Time Series",
+      "XGBoost"
+    ],
+    "salary": "INR 15-24 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/31"
+  },
+  {
+    "id": 32,
+    "title": "AI Solutions Developer",
+    "company": "NextGen AI [Sample Demo]",
+    "location": "Remote",
+    "employment_type": "Full-time",
+    "experience_years": 1.0,
+    "education": "B.Tech CS / AI",
+    "description": "Sample/demo role: Prototype machine learning models, build web demo dashboards, and package solution APIs for stakeholder showcases.",
+    "responsibilities": "Rapidly prototype AI workflows; integrate NLP/ML pipelines; deploy containerized demos.",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "FastAPI",
+      "Scikit-Learn",
+      "Pandas",
+      "SQL"
+    ],
+    "preferred_skills": [
+      "React",
+      "Docker",
+      "NLP",
+      "Git"
+    ],
+    "salary": "INR 8-13 LPA (Sample)",
+    "application_url": "https://example.com/demo-jobs/32"
+  }
+]
